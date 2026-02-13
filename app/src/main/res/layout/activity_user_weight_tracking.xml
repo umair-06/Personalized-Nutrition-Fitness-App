@@ -1,0 +1,89 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/blue2"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <TextView
+            android:id="@+id/text_feedback"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@android:color/black"
+            android:textSize="18dp"
+            android:padding="8dp"
+            android:text="Feedback will appear here..." />
+
+        <!-- Inputs -->
+        <EditText
+            android:id="@+id/edit_text_weight"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter Weight (kg)"
+            android:inputType="numberDecimal" />
+
+        <EditText
+            android:id="@+id/edit_text_calories"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter Calories Burned"
+            android:inputType="numberDecimal" />
+
+        <EditText
+            android:id="@+id/edit_text_performance"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter Performance Metric"
+            android:inputType="numberDecimal" />
+
+        <Button
+            android:id="@+id/btn_add_progress"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Add Progress"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="@color/yellow"
+            android:textColor="@android:color/white" />
+
+        <!-- Weight Graph -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Weight Progress"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp" />
+        <com.jjoe64.graphview.GraphView
+            android:id="@+id/weight_graph"
+            android:layout_width="match_parent"
+            android:layout_height="300dp" />
+
+        <!-- Calories Graph -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Calories Burned Progress"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp" />
+        <com.jjoe64.graphview.GraphView
+            android:id="@+id/calories_graph"
+            android:layout_width="match_parent"
+            android:layout_height="300dp" />
+
+        <!-- Performance Graph -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Performance Progress"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp" />
+        <com.jjoe64.graphview.GraphView
+            android:id="@+id/performance_graph"
+            android:layout_width="match_parent"
+            android:layout_height="300dp" />
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1025944591040",
+    "project_id": "fitnessgoalsapp",
+    "storage_bucket": "fitnessgoalsapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1025944591040:android:06da63b789779735c96b25",
+        "android_client_info": {
+          "package_name": "com.example.nutritionandfitnessgoals"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAyU1oy7WSYrHw6NgelhdXCPFLRkHroFAE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

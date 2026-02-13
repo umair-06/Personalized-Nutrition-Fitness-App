@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="textViewIngredients" type="id" />
+    <item name="textViewNutritionalContent" type="id" />
+    <item name="textViewCookingTime" type="id" />
+    <item name="textViewPreparationSteps" type="id" />
+    <item name="textViewRecipeName" type="id" />
+</resources>

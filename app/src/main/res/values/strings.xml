@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">NutritionandFitnessGoals</string>
+    <string name="cooking_time">Cooking Time: %d minutes</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+
+    <string-array name="fitness_goals">
+        <item>Weight Loss</item>
+        <item>Muscle Gain</item>
+        <item>Endurance</item>
+    </string-array>
+        <string-array name="hydration_options">
+            <item>4 glasses</item>
+            <item>5 glasses</item>
+            <item>6 glasses</item>
+            <item>7 glasses</item>
+            <item>8 glasses</item>
+        </string-array>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="purple">#835FC3</color>
+    <color name="purple2">#E2D2FF</color>
+    <color name="yellow">#FDD14A</color>
+    <color name="pink">#FFA4C3</color>
+    <color name="seagreen">#62BFF1</color>
+    <color name="blue2">#8DD3F3</color>\
+    <color name="sea">#0B6D98</color>
+    <color name="colorPrimaryDark">#5888E7</color>
+    <color name="colorAccent">#F1FCFD</color>
+    <color name="colorPrimary">#0BA8EF</color>
+
+</resources>
